@@ -1,73 +1,72 @@
-# 🎮 GuessDuel – Python Number Guessing Game
+# 🔐 Random Password Generator
 
-**GuessDuel** is a simple two-player number guessing game developed using Python. Players take turns guessing a randomly generated number between 1 and 10. The first player to guess the correct number wins!
+A simple Python-based password generator that creates random passwords using numbers, alphabets, and special characters.
 
-## 🕹️ How to Play
-
-1. Enter the names of both players.
-2. The computer generates a random number between 1 and 100.
-3. Players take turns entering their guesses.
-4. The game counts the total number of guesses.
-5. Once the correct number is guessed, the game declares the winner.
+The user can specify how many numbers, letters, and special characters should be included in the generated password.
 
 ## ✨ Features
 
-- 🎲 Random number generation using Python's `random` module.
-- 👥 Two-player gameplay.
-- 🔄 Continuous guessing using a `while` loop.
-- 🛡️ Basic error handling using `try-except`.
-- 🏆 Automatic winner declaration.
-- 🔢 Guess counter to track the number of attempts.
+- Generate random numbers.
+- Generate uppercase and lowercase letters.
+- Include special characters.
+- Customize password composition by specifying character counts.
+- Randomize the arrangement of generated characters.
+- Combine list elements into a single password string.
 
 ## 🛠️ Technologies Used
 
-- **Language:** Python
-- **Module:** `random`
-- **Concepts:** Variables, loops, conditional statements, user input, exception handling, and arithmetic operators.
+- **Python 3**
+- `random` module
 
-## ⚙️ Requirements
+## 📚 Python Concepts Practised
 
-- Python 3.x
-- Any Python-compatible IDE or terminal.
+This project helped me practise:
 
-## 🚀 How to Run
+- Variables and user input
+- Conditional statements
+- Exception handling (`try-except`)
+- For loops
+- Lists and list methods (`append`, `shuffle`)
+- Random selection (`random.choice`, `random.randint`)
+- String concatenation and `join()`
+- Type conversion
 
-1. Clone this repository:
+## ▶️ How to Run
 
-   ```bash
-   git clone https://github.com/harvirsingh2176-cell/guess-duel-python.git
-   ```
+1. Make sure Python 3 is installed.
+2. Download or clone this repository.
+3. Open a terminal in the project directory.
+4. Run the following command:
 
-2. Navigate to the project directory:
+```bash
+python password_generator.py
+```
 
-   ```bash
-   cd guess-duel-python
-   ```
+## 💻 Example
 
-3. Run the Python file:
+```text
+Number of Numbers:
+5
+Number of Characters:
+8
+Number of Special Characters:
+3
 
-   ```bash
-   python guess_duel.py
-   ```
+Password:
+aG7@k2P!m9#Qx
+```
 
-## 📚 Learning Objectives
+*Note: The generated password will vary each time.*
 
-This project was created to practice fundamental Python programming concepts and develop problem-solving skills through a practical application.
+## 🚀 Future Improvements
 
-## 🔮 Future Improvements
-
-- Add a maximum number of attempts.
-- Display hints such as "Too High" or "Too Low".
-- Allow players to restart the game.
-- Add difficulty levels.
-- Improve turn management and input validation.
+- Add password strength evaluation.
+- Allow users to exclude specific characters.
+- Add minimum and maximum password-length restrictions.
+- Use Python's `secrets` module for cryptographically secure password generation.
+- Develop a graphical user interface using Tkinter.
 
 ## 👨‍💻 Author
 
-**Harvir Singh**
-
-A beginner Python programming project developed as part of my journey into software development.
-
----
-
-⭐ If you find this project interesting, feel free to star the repository!
+A Python programming practice project focused on developing core programming skills through practical applications.
+Harvir Singh
